@@ -2,6 +2,10 @@
 
 A Retrieval-Augmented Generation (RAG) application that answers questions from PDF documents using semantic search and a Large Language Model (LLM). Answers include page-level citations so users can trace information back to the original document.
 
+## Demo
+
+![RAG Application Demo](rag-demo.png)
+
 ## Features
 
 - Extracts and processes text from PDF documents.
